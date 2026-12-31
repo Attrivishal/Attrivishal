@@ -32,7 +32,7 @@ I build **cloud infrastructure** and share **DevOps workflows** and automation c
 
 - 🔭 **Working on:** Cloud automation & DevOps projects
 - 🌱 **Learning:** GitOps · Service Mesh · Observability
-- ☁️ **Focused on:** AWS · Terraform · Kubernetes · CI/CD
+- ☁️ **Focused on:** AWS · Terraform · Kubernetes · CI/CD · Grafana · Prometheus
 - ⚡ **Fun fact:** I automate things so I can be lazy 😴
 
 ---
